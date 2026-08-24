@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TWS.Api/TWS.Api.csproj" />
+  <Project Path="TWS.Tests/TWS.Tests.csproj" />
+</Solution>

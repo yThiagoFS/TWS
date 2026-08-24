@@ -1,0 +1,6 @@
+@TWS.Api_HostAddress = http://localhost:5152
+
+GET {{TWS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
